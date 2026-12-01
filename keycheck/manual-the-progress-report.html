@@ -45,7 +45,7 @@
       </ol>
       <p>The file is called, for example, <em>Meadow View Phase 2 - Progress report 2026-11-19.pdf</em>. The report is A4 landscape, with the project's branding, and the title <strong>PROGRESS REPORT</strong>.</p>
       <p>On the Mac, the report is on the <strong>Site</strong> page too. After it's made, choose <strong>Share…</strong> or <strong>Save…</strong>.</p>
-      <p>See an example: the <a href="samples/meadow-view-progress-report.pdf">sample progress report</a> for Meadow View Phase 2 (PDF, 10 pages).</p>
+      <p>See an example: the <a href="samples/meadow-view-progress-report.pdf">sample progress report</a> for Meadow View Phase 2 (PDF, 12 pages).</p>
 
       <h3 id="choosing-what-goes-in-it">Choosing what goes in it</h3>
 
@@ -59,7 +59,17 @@
       <p>Until a report has been counted, the period starts as <strong>Last 14 days</strong>.</p>
 
       <h4 id="sections">Sections</h4>
-      <p>Under <strong>Include</strong>, switch on the sections you want: <strong>Summary</strong>, <strong>What's changed</strong>, <strong>Plot tracker</strong>, <strong>Outstanding items</strong>, <strong>Documents not received</strong>, <strong>Planning</strong>, <strong>Plot notes</strong>, <strong>Project log</strong> (with <strong>Whole project log</strong>, see chapter 8), <strong>Communal keys</strong> and <strong>Communal meters</strong>. KeyCheck remembers your choice on this device for next time.</p>
+      <p>Under <strong>Include</strong>, switch on the sections you want: <strong>Summary</strong>, <strong>What's changed</strong>, <strong>Plot tracker</strong>, <strong>Outstanding items</strong>, <strong>Documents not received</strong>, <strong>Planning</strong>, <strong>Collateral warranties</strong>, <strong>Section agreements</strong>, <strong>Utilities</strong>, <strong>Plot notes</strong>, <strong>Project log</strong> (with <strong>Whole project log</strong>, see chapter 8), <strong>Communal keys</strong> and <strong>Communal meters</strong>. KeyCheck remembers your choice on this device for next time.</p>
+
+      <p><strong>Collateral warranties</strong>, <strong>Section agreements</strong> and <strong>Utilities</strong> are only listed once the project has something in that register (chapter 6). They start switched on.</p>
+      <figure class="shot">
+        <a href="images/report-sections.png" target="_blank" rel="noopener noreferrer">
+          <img src="images/report-sections.png" alt="The progress report options under Include: Documents not received, Planning, Collateral warranties, Section agreements, Utilities, Building notes, Project log, Communal keys and Communal meters all switched on, Whole project log off, then Count as the latest report" loading="lazy">
+        </a>
+        <figcaption>The register sections in the report options</figcaption>
+      </figure>
+
+      <p>Sections with nothing to show are left out of the report.</p>
       <p>Sections with nothing to show are left out of the report.</p>
       <figure class="shot">
         <a href="images/report-options.png" target="_blank" rel="noopener noreferrer">
@@ -142,6 +152,18 @@
       <p>It's followed by <strong>S106 / CIL obligations</strong>, grouped by when they're due, with the agreement it comes from, the amount, the date complied and the status: <strong>Outstanding</strong>, <strong>Complied</strong> or <strong>Not required</strong>. The heading says how many are left, for example "1 of 5 outstanding", or "None outstanding". The <strong>Planning</strong> switch covers both.</p>
       <p>The report notes that this is a record of the planning documents imported into KeyCheck, not a legal certificate of planning compliance.</p>
 
+      <h4 id="collateral-warranties-section-agreements-and-utilities">Collateral warranties, section agreements and utilities</h4>
+
+      <p>One section for each register that has entries (chapter 6), each a table with the entries needing attention first, then those in progress, not started, and done.</p>
+
+      <ul>
+        <li><strong>Collateral warranties and third party rights</strong>: each warranty with its discipline and element, beneficiaries and form, where it's got to (for example "With the warrantor since 3 Nov 2026 (28 days) · query open"), the deed and PI insurance checks, and notes. The heading says, for example, "3 of 5 completed · 1 needs attention".</li>
+        <li><strong>Section agreements</strong>: each agreement with the authority and reference, stage, where it's got to, the bond and whether it's been released, and notes. The heading says how many are signed.</li>
+        <li><strong>Utilities</strong>: each connection with the provider and reference, stage, where it's got to, the wayleave, and notes. The heading says how many are connected.</li>
+      </ul>
+
+      <p>Each row ends with <strong>Attention</strong>, <strong>In progress</strong>, <strong>Not started</strong> or <strong>Done</strong>. An entry whose dates don't match its project document says so in its notes.</p>
+
       <h4 id="plot-notes">Plot notes</h4>
       <p>The notes on each plot that isn't handed over yet.</p>
 
@@ -172,6 +194,15 @@
         <li><strong>Project documents</strong>: each project document and bundle item, with its status and dates.</li>
         <li><strong>Final snags</strong>: every snag, with who it's with, when it's due, whether it's open, overdue or done, and when it was completed.</li>
       </ul>
+      <p>Under <strong>Registers</strong>, for each register or planning list that has something in it:</p>
+
+      <ul>
+        <li><strong>Collateral warranties</strong>, <strong>Section agreements</strong> and <strong>Utilities</strong>: every entry with all its details and its status.</li>
+        <li><strong>Planning conditions</strong>: every condition on every planning decision, with its timing, status, discharge application and dates.</li>
+        <li><strong>S106 obligations</strong>: every S106 and CIL obligation, with its timing, amount and status.</li>
+      </ul>
+
+      <p>These start with an <strong>ID</strong> column, a long code that never changes for that entry. It lets a spreadsheet, or a contract administration tracker, match each row to the one it had before when you export again, so importing updates rows rather than adding copies. The columns and values are listed in <code>KEYCHECK_EXPORTS.md</code> for anyone building an import.</p>
       <p>Tap <strong>Export</strong>, then share or save the files as usual (on the Mac, choose <strong>Share…</strong> or <strong>Save…</strong>). Each spreadsheet is a separate CSV file, which opens in Excel, Numbers or Google Sheets. Dates are written day first, and long numbers such as MPANs keep every digit.</p>
       <figure class="shot">
         <a href="images/spreadsheet-export.png" target="_blank" rel="noopener noreferrer">
